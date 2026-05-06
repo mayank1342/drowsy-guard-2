@@ -1,0 +1,7 @@
+﻿Analyzing drowsy_guard...
+
+  error - lib\screens\detection_screen.dart:285:6 - Expected to find ')'. - expected_token
+warning - lib\services\alert_service.dart:17:41 - Dead code. Try removing the code, or fixing the code before it so that it can be reached. - dead_code
+warning - lib\services\alert_service.dart:17:44 - The left operand can't be null, so the right operand is never executed. Try removing the operator and the right operand. - dead_null_aware_expression
+
+3 issues found.
