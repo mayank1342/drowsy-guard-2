@@ -1,0 +1,5 @@
+opencv-python
+mediapipe
+playsound
+pyttsx3
+plyer
